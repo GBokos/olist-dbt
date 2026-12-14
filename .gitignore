@@ -1,0 +1,24 @@
+# Ambiente virtual
+.venv/
+
+# Dados brutos da Olist (baixados do Kaggle)
+data/
+
+# Artefatos do dbt
+olist_dbt/target/
+olist_dbt/logs/
+olist_dbt/dbt_packages/
+logs/
+
+# Credenciais: nunca versionar
+.dbt/
+*.json.key
+*-sa.json
+olist-dbt-portfolio-*.json
+profiles.yml
+.env
+
+# Sistema / editor
+__pycache__/
+.DS_Store
+Thumbs.db
